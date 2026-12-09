@@ -17,7 +17,7 @@
         "test:local": "npm run test:local --workspaces --if-present"
     },
     "devDependencies": {
-        "@js-soft/eslint-config-ts": "2.0.5",
+        "@js-soft/eslint-config-ts": "2.0.19",
         "@js-soft/license-check": "1.0.17",
         "@types/jest": "^30.0.0",
         "@types/node": "^26.6.11",
