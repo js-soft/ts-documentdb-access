@@ -20,7 +20,7 @@ jobs:
       - run: bash .ci/build.sh
       - name: Start MongoDB
         uses: supercharge/mongodb-github-action@315db7fe45ac2880b7758f1933e6e5d59afd5e94 # 1.12.1
-      - uses: js-soft/ferretdb-github-action@1.1.3
+      - uses: js-soft/ferretdb-github-action@8346a881c69015a0c8b3f769a6210f60af138acf # 1.1.3
         with:
           ferretdb-telemetry: "enabled"
           ferretdb-port: 27018
