@@ -1,8 +1,6 @@
-import * as os from "node:os";
 import { MongoDbCollectionProvider, MongoDbConnection } from "../src";
 
-// Jest cannot resolve the MongoDB driver's dynamic OS import (NODE-7832).
-const connection = new MongoDbConnection(process.env.CONNECTION_STRING!, { runtimeAdapters: { os } });
+const connection = new MongoDbConnection(process.env.CONNECTION_STRING!);
 let database: MongoDbCollectionProvider;
 
 function randomString() {

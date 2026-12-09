@@ -1,9 +1,7 @@
-import * as os from "node:os";
 import { MongoDbConnection } from "@js-soft/docdb-access-mongo";
 import { TestRunner } from "./TestRunner";
 
-// Jest cannot resolve the MongoDB driver's dynamic OS import (NODE-7832).
-const connection = new MongoDbConnection(process.env.CONNECTION_STRING!, { runtimeAdapters: { os } });
+const connection = new MongoDbConnection(process.env.CONNECTION_STRING!);
 const testRunner = new TestRunner();
 
 beforeAll(async () => {
