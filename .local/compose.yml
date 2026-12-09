@@ -1,12 +1,12 @@
 services:
   mongo:
     container_name: database-mongo
-    image: mongo
+    image: mongo@sha256:0a914fea59146911ea5109112e93a7a2013d8f5c606aae12d86ad3c17b9df4ff
     ports:
       - 27020:27017
 
   postgres:
-    image: ghcr.io/ferretdb/postgres-documentdb:latest
+    image: ghcr.io/ferretdb/postgres-documentdb:latest@sha256:2386795ec2aa7ae559304361979f1dc5708d383ee9020ae63dadc2940dfe58f7
     container_name: database-ferretdb-postgres
     hostname: postgres
     environment:
@@ -15,7 +15,7 @@ services:
       - POSTGRES_DB=postgres
 
   ferret:
-    image: ghcr.io/ferretdb/ferretdb:latest
+    image: ghcr.io/ferretdb/ferretdb:latest@sha256:5706414241eb84f0515512c37b46db0f1b1eac9e5ceb7e4c2523211c184b1985
     container_name: database-ferretdb
     ports:
       - "27024:27017"
