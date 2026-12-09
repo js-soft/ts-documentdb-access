@@ -1,3 +1,4 @@
+import * as os from "node:os";
 import { IDatabaseConnection } from "@js-soft/docdb-access-abstractions";
 import { MongoClient, MongoClientOptions } from "mongodb";
 import { MongoDbCollectionProvider } from "./MongoDbCollectionProvider";
@@ -9,7 +10,13 @@ export class MongoDbConnection implements IDatabaseConnection {
     }
 
     public constructor(connectionString: string, config: MongoClientOptions = {}) {
-        this._client = new MongoClient(connectionString, { ...config, ignoreUndefined: true });
+        this._client = new MongoClient(connectionString, {
+            ...config,
+            ignoreUndefined: true,
+            // Supply the OS adapter directly for Jest environments that cannot load it dynamically.
+            // https://jira.mongodb.org/browse/NODE-7832
+            runtimeAdapters: { ...config.runtimeAdapters, os: config.runtimeAdapters?.os ?? os }
+        });
     }
 
     public async connect(): Promise<this> {

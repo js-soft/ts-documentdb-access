@@ -29,7 +29,7 @@
     "dependencies": {
         "@js-soft/docdb-access-abstractions": "*",
         "fast-json-patch": "^3.1.1",
-        "mongodb": "7.1.1"
+        "mongodb": "7.8.0"
     },
     "publishConfig": {
         "access": "public",
