@@ -17,13 +17,13 @@
         "test:local": "npm run test:local --workspaces --if-present"
     },
     "devDependencies": {
-        "@js-soft/eslint-config-ts": "2.0.20",
+        "@js-soft/eslint-config-ts": "2.0.21",
         "@js-soft/license-check": "1.0.18",
         "@types/jest": "30.0.0",
         "@types/node": "26.6.12",
         "eslint": "10.17.0",
         "jest": "30.5.2",
-        "prettier": "3.10.2",
+        "prettier": "3.10.3",
         "ts-jest": "29.4.15",
         "ts-node": "10.9.2",
         "typescript": "5.9.3"
